@@ -8,6 +8,25 @@
 - Postgresql databázový server
 - Node.js + npm / yarn runtime
 
+- Příprava postgresql databáze
+```sh
+# Ve výchozí konfiguraci je jméno databáze, username i password "semestralka"
+
+# Spuštění psql pod postgres účtem (Linux)
+sudo su postgres
+psql
+
+# psql> 
+create database semestralka;
+create user semestralka with encrypted password 'semestralka';
+grant all on database semestralka to semestralka;
+
+# Pro rails:db:migrate, kde se znovuvytváří databáze
+alter user semestralka createdb;
+
+# Vše co se týče postgresql nastaveno! :tada: 
+```
+
 
 1. Stažení repozitáře přes git
 ```sh
