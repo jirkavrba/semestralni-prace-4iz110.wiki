@@ -1,9 +1,7 @@
-# Webový vyhledávač
-
-## Online demo verze na Heroku
+# Online demo verze na Heroku
 [Odkaz](https://change-this-link.com)
 
-## Instalace pro lokální spuštění
+# Instalace pro lokální spuštění
 0. Prerekvizity
 - Ruby (projekt používá verzi 2.7.2)
 - Bundler
