@@ -1,5 +1,8 @@
 # Online demo verze na Heroku
-[Odkaz](https://change-this-link.com)
+[https://semestralni-prace-4iz110.herokuapp.com/](https://semestralni-prace-4iz110.herokuapp.com/)
+
+![Page preview](https://i.imgur.com/MkXEBnh.png)
+
 
 # Instalace pro lokální spuštění
 0. Prerekvizity
@@ -7,6 +10,7 @@
 - Bundler
 - Postgresql databázový server
 - Node.js + npm / yarn runtime
+- Elasticsearch + spuštěný cluster
 
 - Příprava postgresql databáze
 ```sh
@@ -27,7 +31,6 @@ alter user semestralka createdb;
 # Vše co se týče postgresql nastaveno! :tada: 
 ```
 
-
 1. Stažení repozitáře přes git
 ```sh
 git clone https://github.com/jirkavrba/semestralni-prace-4iz110 # HTTPS
@@ -46,7 +49,17 @@ bundle install
 yarn install
 ```
 
-3. Spuštění serveru
+3. Nastavení připojení k ElasicSearch clusteru (výchozí hodnota je `localhost:9200`)
+```sh
+export ELASTICSEARCH_URL='some-es-cluster-url'
+```
+
+4. Migrace databázových tabulek
+```sh
+rails db:migrate
+```
+
+5. Spuštění serveru
 ```sh
 rails server -e development # Spustí webový server a začne poslouchat na portu 3000
 ```
