@@ -1,8 +1,5 @@
 # Online demo verze na Heroku
-[https://semestralni-prace-4iz110.herokuapp.com/](https://semestralni-prace-4iz110.herokuapp.com/)
-
-![Page preview](https://i.imgur.com/MkXEBnh.png)
-
+[![https://semestralni-prace-4iz110.herokuapp.com/](https://img.shields.io/badge/Online%20version-Heroku-7673C0?style=for-the-badge)](https://semestralni-prace-4iz110.herokuapp.com/)
 
 # Instalace pro lokální spuštění
 0. Prerekvizity
